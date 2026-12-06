@@ -1,66 +1,154 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+```
+ 🔴 🟡 🟢  ─────────────  jalankita.42web.io
+```
 
-## About Laravel
+<img src="public/images/sigli.jpg" alt="Tugu Sigli, Kabupaten Pidie" width="720">
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+# JalanKita
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+**Lapor kerusakan jalan dan jembatan di Kabupaten Pidie, lalu pantau sampai selesai.**
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+[![Demo](https://img.shields.io/badge/DEMO-ONLINE-C6F432?style=for-the-badge&labelColor=000000)](http://jalankita.42web.io/)
+![Laravel](https://img.shields.io/badge/Laravel-12-000000?style=for-the-badge&logo=laravel&logoColor=FF6B6B)
+![PHP](https://img.shields.io/badge/PHP-8.2-000000?style=for-the-badge&logo=php&logoColor=4DA6FF)
+![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=FFD447)
+![Tailwind](https://img.shields.io/badge/Tailwind-v4-000000?style=for-the-badge&logo=tailwindcss&logoColor=5CE1E6)
+![Leaflet](https://img.shields.io/badge/Leaflet-OpenStreetMap-000000?style=for-the-badge&logo=leaflet&logoColor=C6F432)
 
-## Learning Laravel
+**Sistem Informasi Pelaporan dan Pemantauan Kerusakan Jalan dan Jembatan Berbasis Web di Kabupaten Pidie**
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+</div>
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## 📍 Tentang
 
-## Laravel Sponsors
+Kerusakan jalan dan jembatan sering dilaporkan lewat pesan pribadi atau media sosial. Lokasinya tidak jelas, fotonya tercecer, dan pelapor tidak tahu apakah laporannya sudah diperiksa.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+**JalanKita** memusatkan semuanya di satu tempat: warga melapor dengan titik peta dan foto, admin memverifikasi dan memperbarui status, dan pelapor bisa memantau perkembangannya kapan saja. Semua laporan bersifat **privat**.
 
-### Premium Partners
+## ⚡ Fitur
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+| 🧑‍🤝‍🧑 Warga | 🛠️ Admin |
+| --- | --- |
+| Daftar dan masuk akun | Dashboard rekap per status, kategori, dan wilayah |
+| Buat laporan dengan titik peta, GPS, dan foto | Verifikasi laporan dan ubah status |
+| Ubah atau hapus laporan selama masih *Menunggu Verifikasi* | Catat tindak lanjut dan unggah foto dokumentasi |
+| Pantau status dan riwayat laporan | Peta semua laporan |
+| Peta laporan milik sendiri | Kelola kategori dan pengguna |
+| Ganti foto profil | Statistik dan ekspor data (Excel, CSV, GeoJSON, KML) |
 
-## Contributing
+## 🚦 Alur Status
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Status | Arti |
+| --- | --- |
+| 🟠 **Menunggu Verifikasi** | Laporan baru masuk |
+| 🔵 **Diverifikasi** | Admin memastikan laporan valid |
+| 🟣 **Dalam Proses** | Sedang ditindaklanjuti |
+| 🟢 **Selesai** | Pencatatan administratif, final |
+| 🔴 **Ditolak** | Final, dengan alasan yang wajib diisi |
 
-## Code of Conduct
+Status hanya bergerak maju dan tidak bisa mundur.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## 🔒 Privasi dan Keamanan
 
-## Security Vulnerabilities
+- Warga hanya bisa melihat laporannya sendiri, admin melihat semua.
+- Foto disimpan di penyimpanan privat dan hanya bisa dibuka lewat rute yang memeriksa hak akses.
+- Laporan milik orang lain menghasilkan **404**, bukan "tidak berhak", supaya keberadaannya tidak terungkap.
+- Kata sandi di-hash, percobaan masuk dibatasi, semua formulir memakai token CSRF.
+- Peta dan titik laporan dibatasi pada wilayah **Kabupaten Pidie**.
+- 21 pengujian otomatis (PHPUnit) memastikan aturan privasi tidak bocor.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## 🧰 Teknologi
 
-## License
+| Lapisan | Teknologi |
+| --- | --- |
+| Backend | PHP 8.2, Laravel 12 (MVC, Policy, Form Request) |
+| Database | MySQL |
+| Frontend | Blade, Tailwind CSS v4, JavaScript, Vite |
+| Peta | Leaflet dan OpenStreetMap |
+| Pengujian | PHPUnit dan Black Box Testing |
+| Metode | Waterfall |
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+## 🎨 Tampilan
+
+Tema **retro neo-brutalism**: latar krem berbintik, garis hitam tebal, bayangan keras, dan warna lime, biru langit, kuning, serta merah muda. Font memakai **Space Grotesk** dan **Silkscreen**.
+
+## 🚀 Menjalankan di Komputer Sendiri
+
+Butuh PHP 8.2+, Composer, Node.js, dan MySQL (misalnya XAMPP).
+
+```bash
+# 1. Pasang dependensi
+composer install
+npm install
+
+# 2. Siapkan environment
+copy .env.example .env        # Windows (Linux/macOS: cp)
+php artisan key:generate
+```
+
+Buat database kosong bernama `jalankita` di MySQL, lalu atur `.env`:
+
+```env
+DB_DATABASE=jalankita
+DB_USERNAME=root
+DB_PASSWORD=
+ADMIN_NAME="Admin JalanKita"
+ADMIN_EMAIL=admin@contoh.test
+ADMIN_PASSWORD=isi-kata-sandi-sendiri
+```
+
+```bash
+# 3. Buat tabel dan data awal (kategori dan akun admin)
+php artisan migrate --seed
+
+# 4. Jalankan (dua terminal)
+php artisan serve
+npm run dev
+```
+
+Buka `http://127.0.0.1:8000`. Untuk produksi gunakan `npm run build`.
+
+### Pengujian
+
+```bash
+php artisan test --filter=ReportPrivacyTest
+```
+
+## 🗂️ Struktur Singkat
+
+```
+app/
+├─ Enums/ReportStatus.php        status dan alur perpindahannya
+├─ Http/Controllers/             Admin, Warga, Auth, Foto, Profil
+├─ Http/Requests/                validasi laporan dan status
+├─ Models/                       User, Category, Report, ReportPhoto, ...
+├─ Policies/ReportPolicy.php     aturan hak akses laporan
+└─ Services/ReportService.php    logika pembuatan dan perubahan laporan
+resources/
+├─ views/                        halaman publik, warga, dan admin
+├─ css/app.css                   tema retro neo-brutalism
+└─ js/app.js                     peta, formulir, dan animasi
+routes/web.php                   daftar rute
+tests/Feature/                   pengujian privasi
+```
+
+## 👩‍💻 Tim
+
+**Kelompok CNcode**
+
+| Peran | Nama |
+| --- | --- |
+| Frontend | Rismatur Rahmi |
+| Backend | Nely Agustiani |
+
+---
+
+<div align="center">
+
+Dibuat untuk Kabupaten Pidie 💚
+
+</div>
